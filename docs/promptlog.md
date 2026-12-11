@@ -746,7 +746,23 @@ Goal: Create git repo before Vercel deployment
 Prompt: "before doing vercel should not we create the git repo"
 Outcome: Created git repo, pushed to GitHub (Kallal103/whisperflow), deployed to Vercel.
 - GitHub: https://github.com/Kallal103/whisperflow
-- Vercel: https://app-seven-lovat-49.vercel.app: Login, Onboarding (3-step), Voice
+- Vercel: https://app-seven-lovat-49.vercel.app
+
+---
+
+## 2026-12-11 18:15 — [Tool: Claude Code]
+Goal: Generate production smoke test prompt for live Vercel deployment
+Prompt: "let us test live on the vercel link by chrome claude extensions, what prompt should we give?"
+Outcome: Generated smoke test prompt. Live Vercel test result: **ALL 8 FLOWS PASS.** Verdict:
+READY FOR SUBMISSION. Minor issues: settings persistence for non-a11y settings, billing header
+stale after upgrade, layout wrap at narrow width. All cosmetic, no blockers.
+
+---
+
+## 2026-12-11 18:45 — [Tool: Claude Code]
+Goal: Log final live test results and push final promptlog
+Prompt: (received live Vercel smoke test results — all 8 flows PASS)
+Outcome: All 8 flows pass on live Vercel deployment. Prototype is ready for submission.: Login, Onboarding (3-step), Voice
 Capture (animated waveform + canned transcription + action card), History (10 captures, search,
 filters, expandable), Settings (voice profile, integrations, accessibility), Billing (plans,
 mock checkout, usage dashboard), Team (create, invite, admin view). Used 6 parallel agents to
