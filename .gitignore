@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Next.js
+app/.next/
+app/out/
+
+# Build
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Debug
+npm-debug.log*
+
+# Vercel
+.vercel
+
+# PDF style helper (not needed in repo, PDFs are pre-built)
+# docs/pdf-style.css — keep this, it's useful
