@@ -2,6 +2,8 @@
 
 An AI voice product that turns speech into text and actions across the apps people already use.
 
+**Live Prototype:** https://app-seven-lovat-49.vercel.app
+
 ## Key Product Bets
 
 1. **Voice-to-Action, not Voice-to-Text** — We differentiate from Wispr Flow by turning voice into structured actions (CRM updates, tasks, Slack messages), not just transcription.

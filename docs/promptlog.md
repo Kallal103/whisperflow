@@ -744,8 +744,9 @@ submission anyway — "GitHub repo (public, or invite us) containing all code an
 ## 2026-12-11 16:55 — [Tool: Claude Code]
 Goal: Create git repo before Vercel deployment
 Prompt: "before doing vercel should not we create the git repo"
-Outcome: Yes — assignment requires GitHub repo. Creating git repo with proper .gitignore, initial
-commit, then push to GitHub. Vercel can then deploy from the GitHub repo (better than CLI deploy).: Login, Onboarding (3-step), Voice
+Outcome: Created git repo, pushed to GitHub (Kallal103/whisperflow), deployed to Vercel.
+- GitHub: https://github.com/Kallal103/whisperflow
+- Vercel: https://app-seven-lovat-49.vercel.app: Login, Onboarding (3-step), Voice
 Capture (animated waveform + canned transcription + action card), History (10 captures, search,
 filters, expandable), Settings (voice profile, integrations, accessibility), Billing (plans,
 mock checkout, usage dashboard), Team (create, invite, admin view). Used 6 parallel agents to
